@@ -38,7 +38,7 @@ OriginalCoverDL 是一款网易云插件 (基于BetterNCM)，可以调整网易�
 
 插件可以让你直接下载原尺寸的封面，也可以按照自定义尺寸规则调整。
 
-![从左到右按相同比例展示：100% 缩放下的 640 px 封面、125% 缩放下的 800 px 封面和 1500 px 原图](Docs/imgs/preview.jpg)
+![从左到右按相同比例展示：100% 缩放下的 640 px 封面、125% 缩放下的 800 px 封面和 1500 px 原图](Docs/imgs/cover-comparison.webp)
 
 <p align="center">从左到右：<a href="Docs/imgs/cover-640.jpg">640 px（100%）</a> · <a href="Docs/imgs/cover-800.jpg">800 px（125%）</a> · <a href="Docs/imgs/cover-1500.jpg">1500 px（原图）</a></p>
 
