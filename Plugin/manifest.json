@@ -5,7 +5,7 @@
   "preview": "preview.jpg",
   "version": "0.1.0",
   "author": "SmallM1NG",
-  "description": "自定义下载歌曲的内嵌专辑封面尺寸，默认使用原图，不跟随显示缩放。",
+  "description": "自定义下载普通曲目以及播客曲目时内嵌的封面尺寸。",
   "type": "extension",
   "betterncm_version": ">=1.0.0",
   "ncm3-compatible": true,
