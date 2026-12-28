@@ -73,13 +73,11 @@ OriginalCoverDL 是一款网易云插件 (基于BetterNCM)，可以调整网易�
 
 该选项默认关闭，三种模式均可使用。转换格式可能降低画质。已下载的曲目需要重新下载才能应用此设置。
 
+### 界面预览
+
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="Docs/imgs/settings.png">
-    <img width="540" src="Docs/imgs/settings-light.png" alt="OriginalCoverDL 自定义封面设置及普通曲目和播客的日志示例">
-  </picture>
-  <br>
-  v0.1.1 设置预览：<a href="Docs/imgs/settings.png">深色</a> · <a href="Docs/imgs/settings-light.png">浅色</a>
+  <a href="Docs/imgs/settings.png"><img width="48%" src="Docs/imgs/settings.png" alt="OriginalCoverDL 深色界面"></a>
+  <a href="Docs/imgs/settings-light.png"><img width="48%" src="Docs/imgs/settings-light.png" alt="OriginalCoverDL 浅色界面"></a>
 </p>
 
 ---
