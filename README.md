@@ -7,7 +7,7 @@
 	<a href="https://github.com/SmallM1NG/OriginalCoverDL/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/SmallM1NG/OriginalCoverDL?color=brightgreen&label=Latest&style=for-the-badge"></a>
 	<img alt="JavaScript ES2020" src="https://img.shields.io/badge/JavaScript-ES2020-F7DF1E.svg?logo=javascript&logoColor=white&style=for-the-badge">
 	<img alt="Windows x86 / x64" src="https://img.shields.io/badge/Windows-x86%20%2F%20x64-0078D6.svg?logo=windows&logoColor=white&style=for-the-badge">
-	<a href="https://github.com/SmallM1NG/OriginalCoverDL#license"><img alt="License" src="https://img.shields.io/github/license/SmallM1NG/OriginalCoverDL?color=red&label=License&style=for-the-badge"></a>
+	<a href="https://github.com/SmallM1NG/OriginalCoverDL/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/SmallM1NG/OriginalCoverDL?color=red&label=License&style=for-the-badge"></a>
 	<a href="https://github.com/SmallM1NG/OriginalCoverDL/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/SmallM1NG/OriginalCoverDL?style=for-the-badge"></a>
 </p>
 
@@ -25,7 +25,7 @@ OriginalCoverDL 是一款网易云插件 (基于 BetterNCM), 可以调整网易�
 并且修复了网易云 `2.x` 版本下载播客曲目时使用错误封面源
 以及 `2.x`, `3.x` 中 Tag 格式写死 JPEG 但实际文件并不一定为 JPEG 导致部分软件存在的兼容性等问题
 
-> 本项目以 [GPLv3](https://www.gnu.org/licenses/gpl-3.0.html) 开源, 使用, 修改或分发时请遵守该协议.
+> 本项目以 [GPLv3](https://github.com/SmallM1NG/OriginalCoverDL/blob/main/LICENSE) 开源, 使用, 修改或分发时请遵守该协议.
 
 > 插件仅作用于普通歌曲和播客, 不对任何视频类内容生效.\
 > 插件不会改变播放页封面尺寸, 仅对下载的曲目生效.
