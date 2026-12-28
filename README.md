@@ -58,12 +58,28 @@ OriginalCoverDL 是一款网易云插件 (基于BetterNCM)，可以调整网易�
 <a id="如何使用"></a>
 ## 如何使用 ▶️
 
-默认情况下使用「原图」模式，直接获取原始尺寸的封面。
+默认使用「原图」模式，直接获取原始尺寸的封面，不指定压缩质量。
 
-你也可以在插件设置内个性化调整对应的设置。
+「网易云默认」模式直接使用客户端生成的封面地址。开启「强制使用 JPEG」后，插件仍保留客户端指定的尺寸和质量。
+
+「自定义」模式下可以设置两项数值：
+
+- **自定义尺寸**：1–9999 的整数，默认 1000 px。
+- **封面质量**：1–100 的整数，默认 100。
+
+按回车或点击其他位置时保存。清空输入框会恢复该项的默认值；如果填写的不是整数或超出范围，则保留上次保存的值。切换到「原图」或「网易云默认」时，插件会保留这两项设置，但不会应用它们。
+
+网易云客户端在音频标签（Tag）中始终将封面标记为 JPEG，但云端默认返回的图片可能是 PNG 等其他格式。开启「强制使用 JPEG」后，云端会先将封面转为 JPEG 再返回，使图片的实际格式与 Tag 中的标记一致。此功能用于修复部分软件的解析问题。
+
+该选项默认关闭，三种模式均可使用。转换格式可能降低画质。已下载的曲目需要重新下载才能应用此设置。
 
 <p align="center">
-  <img width="540" src="Docs/imgs/settings.png" alt="OriginalCoverDL 插件设置">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Docs/imgs/settings.png">
+    <img width="540" src="Docs/imgs/settings-light.png" alt="OriginalCoverDL 自定义封面设置及普通曲目和播客的日志示例">
+  </picture>
+  <br>
+  v0.1.1 设置预览：<a href="Docs/imgs/settings.png">深色</a> · <a href="Docs/imgs/settings-light.png">浅色</a>
 </p>
 
 ---
