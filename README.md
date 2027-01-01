@@ -7,6 +7,7 @@
 	<a href="https://github.com/SmallM1NG/OriginalCoverDL/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/SmallM1NG/OriginalCoverDL?color=brightgreen&label=Latest&style=for-the-badge"></a>
 	<img alt="JavaScript ES2020" src="https://img.shields.io/badge/JavaScript-ES2020-F7DF1E.svg?logo=javascript&logoColor=white&style=for-the-badge">
 	<img alt="Windows x86 / x64" src="https://img.shields.io/badge/Windows-x86%20%2F%20x64-0078D6.svg?logo=windows&logoColor=white&style=for-the-badge">
+	<img alt="网易云音乐 2.x / 3.x" src="https://img.shields.io/badge/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-2.x%20%2F%203.x-E60026.svg?logo=neteasecloudmusic&logoColor=white&style=for-the-badge">
 	<a href="https://github.com/SmallM1NG/OriginalCoverDL/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/SmallM1NG/OriginalCoverDL?color=red&label=License&style=for-the-badge"></a>
 	<a href="https://github.com/SmallM1NG/OriginalCoverDL/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/SmallM1NG/OriginalCoverDL?style=for-the-badge"></a>
 </p>
